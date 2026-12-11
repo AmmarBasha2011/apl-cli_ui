@@ -1,0 +1,20 @@
+{
+  "name": "cli_ui",
+  "package": "cli-ui",
+  "version": "1.0.0",
+  "title": "مكتبة cli_ui للغة APL",
+  "description": "مكتبة cli_ui للغة APL. كلمات عربية للغة APL تلف حزمة cli_ui.",
+  "entry": "cli_ui_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cli-ui"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cli_ui"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cli_ui"
+}
